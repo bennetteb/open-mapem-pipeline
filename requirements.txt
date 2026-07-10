@@ -1,0 +1,8 @@
+osmnx>=2.0.0
+shapely>=2.0.0
+geopandas>=0.14.0
+pandas>=2.0.0
+requests>=2.28.0
+pyproj>=3.6.0
+networkx>=3.0.0
+pytest>=7.4.0

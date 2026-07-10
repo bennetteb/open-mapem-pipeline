@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
+
+# Local API caches and downloaded datasets
+cache/*
+!cache/.gitkeep
+data/tmr/*
+!data/tmr/.gitkeep
